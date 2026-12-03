@@ -1,0 +1,5 @@
+flutter run -d "adb-OJJJBIJZ49QWLNDE-m6H6Yx._adb-tls-connect._tcp" --dart-define=SUPABASE_URL=https://wqapyjnlolqmgmysyzns.supabase.co --dart-define=SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndxYXB5am5sb2xxbWdteXN5em5zIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgyNjQ1MDMsImV4cCI6MjA5Mzg0MDUwM30.jujiwUvxWD4E-EpbqXNyLswcMF7cfr3rjdD8LF0NoTU
+
+
+
+flutter build apk --release --dart-define=SUPABASE_URL=https://wqapyjnlolqmgmysyzns.supabase.co --dart-define=SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndxYXB5am5sb2xxbWdteXN5em5zIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgyNjQ1MDMsImV4cCI6MjA5Mzg0MDUwM30.jujiwUvxWD4E-EpbqXNyLswcMF7cfr3rjdD8LF0NoTU
